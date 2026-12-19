@@ -34,13 +34,13 @@ async function predictCarbon() {
         const result = await response.json();
         console.log("Result:", result); 
 
-        resultBox.innerHTML =
-            "🌍 " + result.level + " Carbon Emission: " + result.carbon + " kg CO₂";
+        resultBox.textContent =
+            result.level + " Carbon Emission: " + result.carbon + " kg CO2";
 
-        tipsBox.innerHTML = result.tip;
+        tipsBox.textContent = result.tip;
 
     } catch (error) {
-        console.error("ERROR:", error);  
-        resultBox.innerHTML = "❌ Error: Cannot connect or server failed!";
+        console.error("ERROR:", error);
+        resultBox.textContent = "Error: Cannot connect or server failed!";
     }
 }

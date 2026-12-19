@@ -48,13 +48,13 @@ def predict():
     # Levels + tips
     if score < 300:
         level = "LOW"
-        tip = "🌟 Keep going! Your lifestyle is eco-friendly."
+        tip = "Keep going! Your lifestyle is eco-friendly."
     elif score < 700:
         level = "MEDIUM"
-        tip = "⚠ Try reducing travel and energy usage."
+        tip = "Try reducing travel and energy usage."
     else:
         level = "HIGH"
-        tip = "💡 Use public transport\n💡 Reduce electricity usage\n💡 Consider plant-based diet"
+        tip = "Use public transport. Reduce electricity usage. Consider a plant-based diet."
     return jsonify({
         "carbon": round(score, 2),
         "level": level,
