@@ -1,4 +1,4 @@
-# 🌍 Carbon Emission Analyzer
+# 🌍 AI-Carbon Footprint Analyzer and Optimizer
 
 ## 📌 Project Overview
 
