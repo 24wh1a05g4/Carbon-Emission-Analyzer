@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Carbon Footprint Analyzer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+    <div class="card p-4 shadow">
+
+        <h2 class="text-center mb-4">🌍 Carbon Footprint Analyzer</h2>
+
+        <!-- Weight -->
+        <label>Weight (kg)</label>
+        <input type="number" id="weight" class="form-control mb-3">
+
+        <!-- Gender -->
+        <label>Gender</label>
+        <select id="gender" class="form-control mb-3">
+            <option>male</option>
+            <option>female</option>
+            <option>other</option>
+        </select>
+
+        <!-- Diet -->
+        <label>Food Type</label>
+        <select id="diet" class="form-control mb-3">
+            <option>vegetarian</option>
+            <option>non-vegetarian</option>
+            <option>mixed</option>
+        </select>
+
+        <!-- Distance -->
+        <label>Daily Distance Travelled (km)</label>
+        <input type="number" id="distance" class="form-control mb-3">
+
+        <!-- Transport -->
+        <label>Transport Type</label>
+        <select id="transport" class="form-control mb-3">
+            <option>public</option>
+            <option>car</option>
+            <option>bike</option>
+            <option>walk/bicycle</option>
+        </select>
+
+        <button onclick="predictCarbon()" class="btn btn-success w-100">
+            Analyze 🚀
+        </button>
+
+        <h3 id="result" class="mt-4 text-center"></h3>
+        <div id="tips"></div>
+        <p id="tip" class="text-center"></p>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

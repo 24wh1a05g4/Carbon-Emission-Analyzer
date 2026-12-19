@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Welcome! 24WH1A05G4</h2>
+
+{% if user_language %}
+    <p>Your preferred language is: {{ user_language }}</p>
+{% else %}
+    <p>Language not set</p>
+{% endif %}
+
+<a href="/set_language/Telugu">Telugu</a><br>
+<a href="/set_language/Japanese">Japanese</a>
+
+</body>
+</html>

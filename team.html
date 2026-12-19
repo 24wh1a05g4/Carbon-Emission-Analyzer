@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Team Member Profile</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background: linear-gradient(120deg,#667eea,#764ba2);
+color:white;
+text-align:center;
+}
+
+nav{
+background:#111;
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:18px;
+}
+
+h1{
+margin-top:30px;
+}
+
+.menu{
+margin-top:20px;
+}
+
+.menu button{
+padding:10px 20px;
+margin:6px;
+border:none;
+border-radius:5px;
+background:white;
+color:black;
+font-size:16px;
+cursor:pointer;
+}
+
+.menu button:hover{
+background:#ddd;
+}
+
+.content{
+margin-top:30px;
+font-size:18px;
+line-height:1.8;
+}
+
+</style>
+
+<script>
+
+let currentMember="";
+
+function loadProfile(){
+
+const params = new URLSearchParams(window.location.search);
+currentMember = params.get("name");
+
+if(currentMember=="harini"){
+document.getElementById("name").innerHTML="C.S. Harini";
+document.getElementById("college").innerHTML="BVRIT Hyderabad";
+}
+
+if(currentMember=="neha"){
+document.getElementById("name").innerHTML="K. Neha Kumari";
+document.getElementById("college").innerHTML="BVRIT Hyderabad";
+}
+
+if(currentMember=="anudeepthi"){
+document.getElementById("name").innerHTML="E. Anudeepthi";
+document.getElementById("college").innerHTML="BVRIT Hyderabad";
+}
+
+if(currentMember=="sankeerthana"){
+document.getElementById("name").innerHTML="N. Sankeerthana";
+document.getElementById("college").innerHTML="BVRIT Hyderabad";
+}
+
+if(currentMember=="deekshitha"){
+document.getElementById("name").innerHTML="K. Deekshitha";
+document.getElementById("college").innerHTML="BVRIT Hyderabad";
+}
+
+}
+
+function show(section){
+
+let data="";
+
+if(currentMember=="harini"){
+
+if(section=="skills")
+data="HTML, CSS, Java,Python";
+
+if(section=="projects")
+data="Portfolio Website,Chinese Checker,Mental Wellness System";
+
+if(section=="education")
+data="B.Tech – BVRIT Hyderabad";
+
+if(section=="certificates")
+data="Front end Web Development Certificate,codechef(ds,java) Certificate,";
+
+if(section=="contact")
+data="Email: 24wh1a05d7@bvrithyderabad.edu.in";
+
+}
+
+if(currentMember=="neha"){
+
+if(section=="skills")
+data="HTML, CSS, Java, Python";
+
+if(section=="projects")
+data="Portfolio Website,Dilligent Drivers(Python),Mental Wellness System";
+
+if(section=="education")
+data="B.Tech – BVRIT Hyderabad";
+
+if(section=="certificates")
+data="Frontend Development Certificate,Codechef(ds,java),Smart India Hackathon";
+
+if(section=="contact")
+data="Email: 24wh1a05e0@bvrithyderabad.edu.in";
+
+}
+
+if(currentMember=="anudeepthi"){
+
+if(section=="skills")
+data="Python,HTML,Java,CSS";
+
+if(section=="projects")
+data="Portfolio website,Carbon Footprint Calculator,Dilligent Drivers(python)";
+
+if(section=="education")
+data="B.Tech – BVRIT Hyderabad";
+
+if(section=="certificates")
+data="Python Certificate,Codechef(ds,java),Smart India Hackathon";
+
+if(section=="contact")
+data="Email: 24wh1a05e3@bvrithyderabad.edu.in";
+
+}
+
+if(currentMember=="sankeerthana"){
+
+if(section=="skills")
+data="Java, HTML,CSS,Python";
+
+if(section=="projects")
+data="Portfolio website,Library Management System,Carbon Footprint Calculator";
+
+if(section=="education")
+data="B.Tech – BVRIT Hyderabad";
+
+if(section=="certificates")
+data="Codechef(ds,Java)";
+
+if(section=="contact")
+data="Email: 24wh1a05g4@bvrithyderabad.edu.in";
+
+}
+
+if(currentMember=="deekshitha"){
+
+if(section=="skills")
+data="Python, CSS,HTML,Python";
+
+if(section=="projects")
+data="Portfolio website,Carbon Footprint Calculator,Library Managment ";
+
+if(section=="education")
+data="B.Tech – BVRIT Hyderabad";
+
+if(section=="certificates")
+data="Codechef(ds,java)";
+
+if(section=="contact")
+data="Email: 24wh1a05g7@bvrithyderabad.edu.in";
+
+}
+
+document.getElementById("content").innerHTML=data;
+
+}
+
+</script>
+
+</head>
+
+<body onload="loadProfile()">
+
+<nav>
+<a href="team.html">← Back to Team</a>
+</nav>
+
+<h1 id="name"></h1>
+<p id="college"></p>
+
+<div class="menu">
+
+<button onclick="show('skills')">Skills</button>
+<button onclick="show('projects')">Projects</button>
+<button onclick="show('education')">Education</button>
+<button onclick="show('certificates')">Certificates</button>
+<button onclick="show('contact')">Contact</button>
+
+</div>
+
+<div id="content" class="content">
+Click a button to view details
+</div>
+
+</body>
+</html>
